@@ -125,7 +125,7 @@ a {
 }
 
 a:hover {
-    color: #3498db;
+    color: #1f6fa8;
     text-decoration: underline
 }
 
@@ -191,7 +191,7 @@ textarea {
 ::-moz-placeholder,
 :-ms-input-placeholder,
 :-moz-placeholder {
-    color: #727b80
+    color: #5a6469
 }
 
 table {
@@ -342,7 +342,7 @@ body {
     margin: 0;
     font-family: "Roboto";
     font-weight: 400;
-    color: #727b80;
+    color: #5a6469;
     background-color: #fffdfc;
     text-transform: none;
     font-style: normal;
@@ -366,7 +366,7 @@ h6,
 .h6 {
     font-family: "Plus Jakarta Sans";
     font-weight: 800;
-    color: #3498db;
+    color: #1f6fa8;
     margin-top: 0;
     margin-bottom: 0
 }
@@ -374,7 +374,7 @@ h6,
 h1,
 .h1 {
     font-family: "Plus Jakarta Sans";
-    color: #3498db;
+    color: #1f6fa8;
     font-size: 64px;
     line-height: 1.4;
     letter-spacing: 0px;
@@ -405,7 +405,7 @@ h1,
 h2,
 .h2 {
     font-family: "Plus Jakarta Sans";
-    color: #3498db;
+    color: #1f6fa8;
     font-size: 48px;
     line-height: 1.4;
     letter-spacing: 0px;
@@ -436,7 +436,7 @@ h2,
 h3,
 .h3 {
     font-family: "Plus Jakarta Sans";
-    color: #3498db;
+    color: #1f6fa8;
     font-size: 24px;
     line-height: 1.4;
     letter-spacing: 0px;
@@ -490,7 +490,7 @@ h4,
 h5,
 .h5 {
     font-family: "Plus Jakarta Sans";
-    color: #3498db;
+    color: #1f6fa8;
     font-size: 18px;
     line-height: 1.4;
     letter-spacing: 0px;
@@ -521,7 +521,7 @@ h5,
 h6,
 .h6 {
     font-family: "Plus Jakarta Sans";
-    color: #3498db;
+    color: #1f6fa8;
     font-size: 16px;
     line-height: 1.4;
     letter-spacing: 0px;
@@ -1750,42 +1750,42 @@ body.edit .badge:before {
 }
 
 .bg-primary {
-    background: #3498db !important
+    background: #1f6fa8 !important
 }
 
 .color-primary {
-    color: #3498db !important
+    color: #1f6fa8 !important
 }
 
 .fill-primary {
-    fill: #3498db !important
+    fill: #1f6fa8 !important
 }
 
 .stroke-primary {
-    stroke: #3498db !important
+    stroke: #1f6fa8 !important
 }
 
 .bg-active-primary:hover,
 .bg-active-primary.active {
-    background: #3498db !important
+    background: #1f6fa8 !important
 }
 
 .color-active-primary:hover,
 .color-active-primary.active {
-    color: #3498db !important
+    color: #1f6fa8 !important
 }
 
 .border-color-primary {
-    border-color: #3498db !important
+    border-color: #1f6fa8 !important
 }
 
 .border-color-active-primary:hover,
 .border-color-active-primary.active {
-    border-color: #3498db !important
+    border-color: #1f6fa8 !important
 }
 
 .bg-secondary {
-    background: #3498db !important
+    background: #1f6fa8 !important
 }
 
 .color-secondary {
@@ -1820,73 +1820,73 @@ body.edit .badge:before {
 }
 
 .bg-default {
-    background: #727b80 !important
+    background: #5a6469 !important
 }
 
 .color-default {
-    color: #727b80 !important
+    color: #5a6469 !important
 }
 
 .fill-default {
-    fill: #727b80 !important
+    fill: #5a6469 !important
 }
 
 .stroke-default {
-    stroke: #727b80 !important
+    stroke: #5a6469 !important
 }
 
 .bg-active-default:hover,
 .bg-active-default.active {
-    background: #727b80 !important
+    background: #5a6469 !important
 }
 
 .color-active-default:hover,
 .color-active-default.active {
-    color: #727b80 !important
+    color: #5a6469 !important
 }
 
 .border-color-default {
-    border-color: #727b80 !important
+    border-color: #5a6469 !important
 }
 
 .border-color-active-default:hover,
 .border-color-active-default.active {
-    border-color: #727b80 !important
+    border-color: #5a6469 !important
 }
 
 .bg-text {
-    background: #727b80 !important
+    background: #5a6469 !important
 }
 
 .color-text {
-    color: #727b80 !important
+    color: #5a6469 !important
 }
 
 .fill-text {
-    fill: #727b80 !important
+    fill: #5a6469 !important
 }
 
 .stroke-text {
-    stroke: #727b80 !important
+    stroke: #5a6469 !important
 }
 
 .bg-active-text:hover,
 .bg-active-text.active {
-    background: #727b80 !important
+    background: #5a6469 !important
 }
 
 .color-active-text:hover,
 .color-active-text.active {
-    color: #727b80 !important
+    color: #5a6469 !important
 }
 
 .border-color-text {
-    border-color: #727b80 !important
+    border-color: #5a6469 !important
 }
 
 .border-color-active-text:hover,
 .border-color-active-text.active {
-    border-color: #727b80 !important
+    border-color: #5a6469 !important
 }
 
 .bg-background {
@@ -2135,9 +2135,9 @@ body.edit .badge:before {
 }
 
 .ed-form-button>button:not(.button) {
-    background: #3498db;
+    background: #1f6fa8;
     color: #fffdfc;
-    border-color: #3498db;
+    border-color: #1f6fa8;
     border: none
 }
 
@@ -2165,8 +2165,8 @@ body.edit .badge:before {
     box-shadow: none;
     transform: none;
     transition: all .3s ease-in-out;
-    background: #3498db;
-    color: #3d3d3a;
+    background: #1f6fa8;
+    color: #fffdfc;
     border-color: rgba(0, 0, 0, 0);
     padding: 12px 20px;
     font-size: 16px;
@@ -2182,7 +2182,7 @@ body.edit .badge:before {
 .ed-form-button>button.active:not(.button),
 .button:hover,
 .ed-form-button>button:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2238,8 +2238,8 @@ body.edit .badge:before {
 
 .button.bg-primary,
 .ed-form-button>button.bg-primary:not(.button) {
-    background: #3498db;
-    color: #3d3d3a;
+    background: #1f6fa8;
+    color: #fffdfc;
     border-color: rgba(0, 0, 0, 0)
 }
 
@@ -2247,7 +2247,7 @@ body.edit .badge:before {
 .ed-form-button>button.bg-primary.active:not(.button),
 .button.bg-primary:hover,
 .ed-form-button>button.bg-primary:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2264,7 +2264,7 @@ body.edit .badge:before {
 .ed-form-button>button.bg-secondary.active:not(.button),
 .button.bg-secondary:hover,
 .ed-form-button>button.bg-secondary:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2272,8 +2272,8 @@ body.edit .badge:before {
 
 .button.bg-default,
 .ed-form-button>button.bg-default:not(.button) {
-    background: #727b80;
-    color: #3d3d3a;
+    background: #1f6fa8;
+    color: #fffdfc;
     border-color: rgba(0, 0, 0, 0)
 }
 
@@ -2281,7 +2281,7 @@ body.edit .badge:before {
 .ed-form-button>button.bg-default.active:not(.button),
 .button.bg-default:hover,
 .ed-form-button>button.bg-default:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2289,7 +2289,7 @@ body.edit .badge:before {
 
 .button.bg-text,
 .ed-form-button>button.bg-text:not(.button) {
-    background: #727b80;
+    background: #5a6469;
     color: #3d3d3a;
     border-color: rgba(0, 0, 0, 0)
 }
@@ -2298,7 +2298,7 @@ body.edit .badge:before {
 .ed-form-button>button.bg-text.active:not(.button),
 .button.bg-text:hover,
 .ed-form-button>button.bg-text:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2315,7 +2315,7 @@ body.edit .badge:before {
 .ed-form-button>button.bg-background.active:not(.button),
 .button.bg-background:hover,
 .ed-form-button>button.bg-background:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2332,7 +2332,7 @@ body.edit .badge:before {
 .ed-form-button>button.bg-user-1.active:not(.button),
 .button.bg-user-1:hover,
 .ed-form-button>button.bg-user-1:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2349,7 +2349,7 @@ body.edit .badge:before {
 .ed-form-button>button.bg-user-2.active:not(.button),
 .button.bg-user-2:hover,
 .ed-form-button>button.bg-user-2:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2366,7 +2366,7 @@ body.edit .badge:before {
 .ed-form-button>button.bg-user-3.active:not(.button),
 .button.bg-user-3:hover,
 .ed-form-button>button.bg-user-3:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2383,7 +2383,7 @@ body.edit .badge:before {
 .ed-form-button>button.bg-user-4.active:not(.button),
 .button.bg-user-4:hover,
 .ed-form-button>button.bg-user-4:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2400,7 +2400,7 @@ body.edit .badge:before {
 .ed-form-button>button.bg-user-5.active:not(.button),
 .button.bg-user-5:hover,
 .ed-form-button>button.bg-user-5:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2417,7 +2417,7 @@ body.edit .badge:before {
 .ed-form-button>button.bg-transparent.active:not(.button),
 .button.bg-transparent:hover,
 .ed-form-button>button.bg-transparent:hover:not(.button) {
-    background: #9c9ea0;
+    background: #15527d;
     color: #fff;
     border-color: rgba(0, 0, 0, 0);
     cursor: pointer
@@ -2475,7 +2475,7 @@ body.edit .badge:before {
 .ed-text ul>li::before,
 .imprint ul>li::before,
 .legal ul>li::before {
-    color: #3498db;
+    color: #1f6fa8;
     content: "";
     display: inline-block;
     font-family: FontAwesome;
@@ -2513,7 +2513,15 @@ pre {
     flex-basis: auto;
     z-index: 10;
     background: #b9dbf2;
-    fill: lime
+    fill: lime;
+    /* Sticky em CSS puro. O handleSticky() de js/custom.js remove a classe
+       .sticky no init e logo depois estoura em "viewport.observe is not a
+       function", entao o header nunca grudava e o seletor .sticky era codigo
+       morto. position: sticky nao precisa de spacer: o elemento continua no
+       fluxo, entao nao ha sobreposicao nem --spacer-height para calibrar. */
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.12)
 }
 
 @keyframes slideDown {
@@ -2556,22 +2564,22 @@ pre {
 .ed-element.preset-menu-v2-healthy .h5,
 .ed-element.preset-menu-v2-healthy h6,
 .ed-element.preset-menu-v2-healthy .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-menu-v2-healthy h1,
 .ed-element.preset-menu-v2-healthy .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-menu-v2-healthy h2,
 .ed-element.preset-menu-v2-healthy .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-menu-v2-healthy h3,
 .ed-element.preset-menu-v2-healthy .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-menu-v2-healthy h4,
@@ -2581,12 +2589,12 @@ pre {
 
 .ed-element.preset-menu-v2-healthy h5,
 .ed-element.preset-menu-v2-healthy .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-menu-v2-healthy h6,
 .ed-element.preset-menu-v2-healthy .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-menu-v2-healthy>.inner {
@@ -2701,21 +2709,21 @@ pre {
     box-sizing: border-box;
     z-index: 10;
     line-height: 1;
-    color: #727b80;
+    color: #5a6469;
     font-family: "Plus Jakarta Sans";
     letter-spacing: 0
 }
 
 @media screen and (min-width: 61rem) {
     .ed-element.preset-menu-v2-healthy .ed-menu a {
-        color: #727b80
+        color: #5a6469
     }
 }
 
 @media screen and (-ms-high-contrast: active),
 (-ms-high-contrast: none) and (min-width: 61rem) {
     .ed-element.preset-menu-v2-healthy .ed-menu a {
-        color: #727b80
+        color: #5a6469
     }
 }
 
@@ -2754,7 +2762,7 @@ pre {
     display: block;
     z-index: -1;
     transition: all .3s ease;
-    background: #727b80
+    background: #5a6469
 }
 
 .ed-element.preset-menu-v2-healthy .ed-menu>ul>li>a:after {
@@ -2782,7 +2790,7 @@ pre {
         display: block;
         z-index: -1;
         transition: all .3s ease;
-        background: #727b80
+        background: #5a6469
     }
 
     .ed-element.preset-menu-v2-healthy .ed-menu>ul>li>a:after {
@@ -2811,7 +2819,7 @@ pre {
         display: block;
         z-index: -1;
         transition: all .3s ease;
-        background: #727b80
+        background: #5a6469
     }
 
     .ed-element.preset-menu-v2-healthy .ed-menu>ul>li>a:after {
@@ -2841,7 +2849,7 @@ pre {
         display: block;
         z-index: -1;
         transition: all .3s ease;
-        background: #727b80
+        background: #5a6469
     }
 
     .ed-element.preset-menu-v2-healthy .ed-menu>ul>li>a:after {
@@ -2929,7 +2937,7 @@ pre {
 .ed-element.preset-menu-v2-healthy .ed-menu .menu-sub .menu-level-2 a {
     width: 100%;
     display: block;
-    color: #727b80;
+    color: #5a6469;
     text-transform: uppercase;
     font-weight: 400;
     font-style: normal;
@@ -2950,7 +2958,7 @@ pre {
 
     .ed-element.preset-menu-v2-healthy .ed-menu .menu-sub .menu-level-1 a,
     .ed-element.preset-menu-v2-healthy .ed-menu .menu-sub .menu-level-2 a {
-        color: #727b80
+        color: #5a6469
     }
 }
 
@@ -2959,7 +2967,7 @@ pre {
 
     .ed-element.preset-menu-v2-healthy .ed-menu .menu-sub .menu-level-1 a,
     .ed-element.preset-menu-v2-healthy .ed-menu .menu-sub .menu-level-2 a {
-        color: #727b80
+        color: #5a6469
     }
 }
 
@@ -3030,7 +3038,7 @@ pre {
     display: block;
     z-index: -1;
     transition: all .3s ease;
-    background: #727b80
+    background: #5a6469
 }
 
 .ed-element.preset-menu-v2-healthy .ed-menu .menu-sub .menu-level-1>li>a:after,
@@ -3065,7 +3073,7 @@ pre {
         display: block;
         z-index: -1;
         transition: all .3s ease;
-        background: #727b80
+        background: #5a6469
     }
 
     .ed-element.preset-menu-v2-healthy .ed-menu .menu-sub .menu-level-1>li>a:after,
@@ -3101,7 +3109,7 @@ pre {
         display: block;
         z-index: -1;
         transition: all .3s ease;
-        background: #727b80
+        background: #5a6469
     }
 
     .ed-element.preset-menu-v2-healthy .ed-menu .menu-sub .menu-level-1>li>a:after,
@@ -3138,7 +3146,7 @@ pre {
         display: block;
         z-index: -1;
         transition: all .3s ease;
-        background: #727b80
+        background: #5a6469
     }
 
     .ed-element.preset-menu-v2-healthy .ed-menu .menu-sub .menu-level-1>li>a:after,
@@ -3259,8 +3267,10 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
     top: 0;
     left: 0;
     z-index: 4;
-    box-shadow: 2px, 2px, 4px, 0, rgba(0, 0, 0, 0.2);
-    background: rgba(185, 219, 242, 0.655)
+    box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.12);
+    background: rgba(185, 219, 242, 0.92);
+    -webkit-backdrop-filter: saturate(180%) blur(8px);
+    backdrop-filter: saturate(180%) blur(8px)
 }
 
 .ed-element.preset-menu-v2-healthy.sticky h1,
@@ -3275,22 +3285,22 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
 .ed-element.preset-menu-v2-healthy.sticky .h5,
 .ed-element.preset-menu-v2-healthy.sticky h6,
 .ed-element.preset-menu-v2-healthy.sticky .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-menu-v2-healthy.sticky h1,
 .ed-element.preset-menu-v2-healthy.sticky .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-menu-v2-healthy.sticky h2,
 .ed-element.preset-menu-v2-healthy.sticky .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-menu-v2-healthy.sticky h3,
 .ed-element.preset-menu-v2-healthy.sticky .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-menu-v2-healthy.sticky h4,
@@ -3300,17 +3310,17 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
 
 .ed-element.preset-menu-v2-healthy.sticky h5,
 .ed-element.preset-menu-v2-healthy.sticky .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-menu-v2-healthy.sticky h6,
 .ed-element.preset-menu-v2-healthy.sticky .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 @media screen and (min-width: 61rem) {
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu>ul>li a {
-        color: #727b80
+        color: #5a6469
     }
 
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu>ul>li:hover>a,
@@ -3330,7 +3340,7 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
         display: block;
         z-index: -1;
         transition: all .3s ease;
-        background: #727b80
+        background: #5a6469
     }
 
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu>ul>li>a:after {
@@ -3358,7 +3368,7 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
 
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu .menu-sub .menu-level-1 a,
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu .menu-sub .menu-level-2 a {
-        color: #727b80
+        color: #5a6469
     }
 
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu .menu-sub .menu-level-1>li:hover>a,
@@ -3383,7 +3393,7 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
         display: block;
         z-index: -1;
         transition: all .3s ease;
-        background: #727b80
+        background: #5a6469
     }
 
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu .menu-sub .menu-level-1>li>a:after,
@@ -3410,7 +3420,7 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
 @media screen and (-ms-high-contrast: active),
 (-ms-high-contrast: none) and (min-width: 61rem) {
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu>ul>li a {
-        color: #727b80
+        color: #5a6469
     }
 
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu>ul>li:hover>a,
@@ -3430,7 +3440,7 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
         display: block;
         z-index: -1;
         transition: all .3s ease;
-        background: #727b80
+        background: #5a6469
     }
 
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu>ul>li>a:after {
@@ -3458,7 +3468,7 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
 
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu .menu-sub .menu-level-1 a,
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu .menu-sub .menu-level-2 a {
-        color: #727b80
+        color: #5a6469
     }
 
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu .menu-sub .menu-level-1>li:hover>a,
@@ -3483,7 +3493,7 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
         display: block;
         z-index: -1;
         transition: all .3s ease;
-        background: #727b80
+        background: #5a6469
     }
 
     body:not(.open-menu) .ed-element.preset-menu-v2-healthy.sticky .ed-menu .menu-sub .menu-level-1>li>a:after,
@@ -3518,21 +3528,21 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
 }
 
 .ed-element.preset-menu-v2-healthy.sticky .mobile-cont>.inner>.ed-element.ed-icon svg {
-    fill: #727b80
+    fill: #5a6469
 }
 
 .ed-element.preset-menu-v2-healthy.sticky .menu-trigger {
-    border-color: #727b80
+    border-color: #5a6469
 }
 
 .ed-element.preset-menu-v2-healthy.sticky .menu-trigger .menu-trigger-box:before {
-    color: #727b80
+    color: #5a6469
 }
 
 .ed-element.preset-menu-v2-healthy.sticky .menu-trigger .menu-trigger-box .menu-trigger-inner,
 .ed-element.preset-menu-v2-healthy.sticky .menu-trigger .menu-trigger-box .menu-trigger-inner:before,
 .ed-element.preset-menu-v2-healthy.sticky .menu-trigger .menu-trigger-box .menu-trigger-inner:after {
-    background: #727b80
+    background: #5a6469
 }
 
 @media screen and (min-width: 61rem) {
@@ -3561,7 +3571,7 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
 }
 
 .ed-element.preset-menu-v2-healthy .mobile-cont>.inner>.ed-element.ed-icon svg {
-    fill: #727b80;
+    fill: #5a6469;
     width: calc(10px * 2 + 4px * 3);
     height: calc(10px * 2 + 4px * 3);
     display: block
@@ -3589,7 +3599,7 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
 .ed-element.preset-menu-v2-healthy .menu-trigger {
     border-width: 1px;
     border-style: none;
-    border-color: #727b80;
+    border-color: #5a6469;
     border-radius: 0;
     transition: all .3s ease-in-out;
     transition-property: opacity;
@@ -3655,7 +3665,7 @@ body:not(.open-menu) .ed-element.preset-menu-v2-healthy {
     width: 50px;
     height: 4px;
     border-radius: 0;
-    background-color: #727b80;
+    background-color: #5a6469;
     position: absolute;
     transition-property: transform, width, margin-left;
     transition-duration: .8s;
@@ -3830,22 +3840,22 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box .h5,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box h6,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box h1,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box h2,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box h3,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box h4,
@@ -3855,18 +3865,18 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box h5,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box h6,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box a,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box a:hover {
-    color: #727b80
+    color: #5a6469
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-box .ed-menu ul {
@@ -3902,7 +3912,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar a,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar i,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar a:hover {
-    color: #727b80
+    color: #5a6469
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar h1,
@@ -3917,22 +3927,22 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar .h5,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar h6,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar h1,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar h2,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar h3,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar h4,
@@ -3942,12 +3952,12 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar h5,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar h6,
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar .ed-element {
@@ -3959,7 +3969,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 }
 
 .ed-element.preset-footer-thrud-v3-healthy .footer-thrud-bar svg {
-    fill: #727b80;
+    fill: #5a6469;
     width: 3rem;
     height: 3rem;
     display: block;
@@ -4077,8 +4087,8 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-social-icons-v3-healthy .social-icons-icon a:hover,
 .ed-element.preset-social-icons-v3-healthy .social-icons-icon a.active {
-    background: #727b80;
-    border-color: #3498db
+    background: #5a6469;
+    border-color: #1f6fa8
 }
 
 .ed-element.preset-social-icons-v3-healthy .social-icons-icon a:hover svg,
@@ -4150,22 +4160,22 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box .h5,
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box h6,
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box h1,
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box h2,
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box h3,
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box h4,
@@ -4175,17 +4185,17 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box h5,
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box h6,
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box,
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box .ed-element:not(.ed-button)>a {
-    color: #727b80
+    color: #5a6469
 }
 
 .ed-element.preset-unequal-columns-v2-healthy>.inner>.unequal-columns-box>.inner {
@@ -4297,7 +4307,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-boxes-v3-healthy .boxes-icon svg {
     display: block;
-    fill: #3498db;
+    fill: #1f6fa8;
     height: 48px;
     width: 48px;
     line-height: 48px
@@ -4312,7 +4322,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
     background: rgba(0, 0, 0, 0);
     border-width: 1px;
     border-style: none;
-    border-color: #3498db;
+    border-color: #1f6fa8;
     border-radius: 0px;
     box-shadow: none
 }
@@ -4359,22 +4369,22 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box .h5,
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box h6,
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box h1,
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box h2,
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box h3,
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box h4,
@@ -4384,18 +4394,18 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box h5,
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box h6,
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box,
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box .ed-text a,
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box .ed-element:not(.ed-button)>a {
-    color: #727b80
+    color: #5a6469
 }
 
 .ed-element.preset-boxes-v3-healthy>.inner>.boxes-box {
@@ -4607,7 +4617,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-boxes-v3-healthy2 .boxes-icon {
     padding: 20px;
-    background: #fbb6f4;
+    background: #b9dbf2;
     border-width: 1px;
     border-style: none;
     border-color: #b9dbf2;
@@ -4617,7 +4627,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-boxes-v3-healthy2 .boxes-icon svg {
     display: block;
-    fill: #fff;
+    fill: #1f6fa8;
     height: 64px;
     width: 64px;
     line-height: 64px
@@ -4632,7 +4642,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
     background: #fff;
     border-width: 1px;
     border-style: none;
-    border-color: #3498db;
+    border-color: #1f6fa8;
     border-radius: 32px 32px 32px 32px;
     box-shadow: 4px 4px 20px 0 rgba(156, 158, 160, 0.4)
 }
@@ -4691,22 +4701,22 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box .h5,
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box h6,
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box h1,
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box h2,
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box h3,
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box h4,
@@ -4716,18 +4726,18 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box h5,
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box h6,
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box,
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box .ed-text a,
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box .ed-element:not(.ed-button)>a {
-    color: #727b80
+    color: #5a6469
 }
 
 .ed-element.preset-boxes-v3-healthy2>.inner>.boxes-box {
@@ -4860,22 +4870,22 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box .h5,
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box h6,
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box h1,
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box h2,
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box h3,
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box h4,
@@ -4885,17 +4895,17 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box h5,
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box h6,
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box,
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box .ed-element:not(.ed-button)>a {
-    color: #727b80
+    color: #5a6469
 }
 
 .ed-element.preset-image-boxes-v3-healthy .image-boxes-box>.inner>.ed-element:not(.ed-image) {
@@ -4993,7 +5003,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
     border-width: 1px;
     border-radius: 2rem 2rem 2rem 2rem;
     border-style: none;
-    border-color: #3498db
+    border-color: #1f6fa8
 }
 
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* h1,
@@ -5008,22 +5018,22 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* .h5,
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* h6,
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* h1,
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* h2,
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* h3,
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* h4,
@@ -5033,17 +5043,17 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* h5,
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* h6,
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>*,
 .ed-element.preset-slider-content-v3-healthy .ed-content-slider .slick-track>* .ed-element:not(.ed-button)>a {
-    color: #727b80
+    color: #5a6469
 }
 
 @media screen and (max-width: 60.9375rem) {
@@ -5090,7 +5100,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
     border-width: 1px;
     border-radius: 100% 100% 100% 100%;
     border-style: none;
-    border-color: #3498db;
+    border-color: #1f6fa8;
     box-shadow: none;
     transition: all .3s ease-in-out
 }
@@ -5133,8 +5143,8 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 }
 
 .ed-element.preset-slider-content-v3-healthy .slick-arrow:hover {
-    background-color: #727b80;
-    color: #3498db
+    background-color: #5a6469;
+    color: #1f6fa8
 }
 
 @media screen and (min-width: 36rem) {
@@ -5172,7 +5182,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .edit .ed-element.preset-slider-content-v3-healthy .dots li:first-child button,
 .preview .ed-element.preset-slider-content-v3-healthy .dots li:first-child button {
-    background: #3498db
+    background: #1f6fa8
 }
 
 .ed-element.preset-slider-content-v3-healthy .ed-element.ed-content-slider .slick-dots {
@@ -5207,7 +5217,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 }
 
 .ed-element.preset-slider-content-v3-healthy .ed-element.ed-content-slider .slick-dots li.slick-active button {
-    background: #3498db
+    background: #1f6fa8
 }
 
 .ed-element.preset-slider-content-v3-healthy .slick-slide:not(.slick-active.slick-center) {
@@ -5253,22 +5263,22 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-call-to-action-signup-healthy .h5,
 .ed-element.preset-call-to-action-signup-healthy h6,
 .ed-element.preset-call-to-action-signup-healthy .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-call-to-action-signup-healthy h1,
 .ed-element.preset-call-to-action-signup-healthy .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-call-to-action-signup-healthy h2,
 .ed-element.preset-call-to-action-signup-healthy .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-call-to-action-signup-healthy h3,
 .ed-element.preset-call-to-action-signup-healthy .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-call-to-action-signup-healthy h4,
@@ -5278,12 +5288,12 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 
 .ed-element.preset-call-to-action-signup-healthy h5,
 .ed-element.preset-call-to-action-signup-healthy .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-call-to-action-signup-healthy h6,
 .ed-element.preset-call-to-action-signup-healthy .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-call-to-action-signup-healthy .ed-headline *,
@@ -5668,7 +5678,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form textarea .h5,
 .ed-element.preset-horizontal-form-v3-healthy form textarea h6,
 .ed-element.preset-horizontal-form-v3-healthy form textarea .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"] h1,
@@ -5683,7 +5693,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select .h1,
 .ed-element.preset-horizontal-form-v3-healthy form textarea h1,
 .ed-element.preset-horizontal-form-v3-healthy form textarea .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"] h2,
@@ -5698,7 +5708,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select .h2,
 .ed-element.preset-horizontal-form-v3-healthy form textarea h2,
 .ed-element.preset-horizontal-form-v3-healthy form textarea .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"] h3,
@@ -5713,7 +5723,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select .h3,
 .ed-element.preset-horizontal-form-v3-healthy form textarea h3,
 .ed-element.preset-horizontal-form-v3-healthy form textarea .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"] h4,
@@ -5743,7 +5753,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select .h5,
 .ed-element.preset-horizontal-form-v3-healthy form textarea h5,
 .ed-element.preset-horizontal-form-v3-healthy form textarea .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"] h6,
@@ -5758,7 +5768,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select .h6,
 .ed-element.preset-horizontal-form-v3-healthy form textarea h6,
 .ed-element.preset-horizontal-form-v3-healthy form textarea .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"],
@@ -5885,7 +5895,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover .h5,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover h6,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:hover h1,
@@ -5900,7 +5910,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select:hover .h1,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover h1,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:hover h2,
@@ -5915,7 +5925,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select:hover .h2,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover h2,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:hover h3,
@@ -5930,7 +5940,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select:hover .h3,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover h3,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:hover h4,
@@ -5960,7 +5970,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select:hover .h5,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover h5,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:hover h6,
@@ -5975,7 +5985,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select:hover .h6,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover h6,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:hover .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:hover,
@@ -6093,7 +6103,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus .h5,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus h6,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:focus h1,
@@ -6108,7 +6118,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select:focus .h1,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus h1,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:focus h2,
@@ -6123,7 +6133,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select:focus .h2,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus h2,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:focus h3,
@@ -6138,7 +6148,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select:focus .h3,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus h3,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:focus h4,
@@ -6168,7 +6178,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select:focus .h5,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus h5,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:focus h6,
@@ -6183,7 +6193,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
 .ed-element.preset-horizontal-form-v3-healthy form select:focus .h6,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus h6,
 .ed-element.preset-horizontal-form-v3-healthy form textarea:focus .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy form input[type="text"]:focus,
@@ -6575,7 +6585,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
     font-size: 11px;
     line-height: 1;
     text-decoration: none;
-    background: #3498db;
+    background: #1f6fa8;
     padding: 8px 8px;
     border-radius: .25rem;
     letter-spacing: 1.5px;
@@ -6799,7 +6809,7 @@ body.open-menu .ed-element.preset-menu-v2-healthy .menu-trigger .menu-trigger-bo
     background: rgba(243, 109, 71, 0.1);
     border-width: 1px;
     border-style: none;
-    border-color: #3498db;
+    border-color: #1f6fa8;
     border-radius: 16px 16px 16px 16px;
     box-shadow: none
 }
@@ -7016,22 +7026,22 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-overlay-v3-healthy .h5,
 .ed-element.preset-overlay-v3-healthy h6,
 .ed-element.preset-overlay-v3-healthy .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-overlay-v3-healthy h1,
 .ed-element.preset-overlay-v3-healthy .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-overlay-v3-healthy h2,
 .ed-element.preset-overlay-v3-healthy .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-overlay-v3-healthy h3,
 .ed-element.preset-overlay-v3-healthy .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-overlay-v3-healthy h4,
@@ -7041,22 +7051,22 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 
 .ed-element.preset-overlay-v3-healthy h5,
 .ed-element.preset-overlay-v3-healthy .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-overlay-v3-healthy h6,
 .ed-element.preset-overlay-v3-healthy .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-overlay-v3-healthy .ed-text,
 .ed-element.preset-overlay-v3-healthy .ed-text .ed-text a,
 .ed-element.preset-overlay-v3-healthy .ed-text .ed-element:not(.ed-button)>a {
-    color: #727b80
+    color: #5a6469
 }
 
 .ed-element.preset-overlay-v3-healthy .mfp-close {
-    color: #3498db;
+    color: #1f6fa8;
     background: #fffdfc;
     transition: all .3s ease-in-out
 }
@@ -7261,7 +7271,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea .h5,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea h6,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"] h1,
@@ -7276,7 +7286,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select .h1,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea h1,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"] h2,
@@ -7291,7 +7301,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select .h2,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea h2,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"] h3,
@@ -7306,7 +7316,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select .h3,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea h3,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"] h4,
@@ -7336,7 +7346,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select .h5,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea h5,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"] h6,
@@ -7351,7 +7361,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select .h6,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea h6,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"],
@@ -7478,7 +7488,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover .h5,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover h6,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:hover h1,
@@ -7493,7 +7503,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select:hover .h1,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover h1,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:hover h2,
@@ -7508,7 +7518,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select:hover .h2,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover h2,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:hover h3,
@@ -7523,7 +7533,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select:hover .h3,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover h3,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:hover h4,
@@ -7553,7 +7563,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select:hover .h5,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover h5,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:hover h6,
@@ -7568,7 +7578,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select:hover .h6,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover h6,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:hover .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:hover,
@@ -7686,7 +7696,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus .h5,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus h6,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:focus h1,
@@ -7701,7 +7711,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select:focus .h1,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus h1,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:focus h2,
@@ -7716,7 +7726,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select:focus .h2,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus h2,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:focus h3,
@@ -7731,7 +7741,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select:focus .h3,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus h3,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:focus h4,
@@ -7761,7 +7771,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select:focus .h5,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus h5,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:focus h6,
@@ -7776,7 +7786,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-horizontal-form-v3-healthy-contact form select:focus .h6,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus h6,
 .ed-element.preset-horizontal-form-v3-healthy-contact form textarea:focus .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-horizontal-form-v3-healthy-contact form input[type="text"]:focus,
@@ -8015,7 +8025,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 
 .ed-element.preset-boxes-v3-icons-outside .boxes-icon {
     padding: 16px;
-    background: #3498db;
+    background: #1f6fa8;
     border-width: 0px;
     border-style: solid;
     border-color: #b9dbf2;
@@ -8040,7 +8050,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
     background: #f0f2f1;
     border-width: 0px;
     border-style: solid;
-    border-color: #3498db;
+    border-color: #1f6fa8;
     border-radius: 0px;
     box-shadow: none
 }
@@ -8087,22 +8097,22 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box .h5,
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box h6,
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box h1,
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box h2,
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box h3,
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box h4,
@@ -8112,18 +8122,18 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box h5,
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box h6,
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box,
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box .ed-text a,
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box .ed-element:not(.ed-button)>a {
-    color: #727b80
+    color: #5a6469
 }
 
 .ed-element.preset-boxes-v3-icons-outside>.inner>.boxes-box {
@@ -8156,7 +8166,7 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
     background: #fffdfc;
     border-width: 1px;
     border-style: none;
-    border-color: #3498db;
+    border-color: #1f6fa8;
     border-radius: 0;
     box-shadow: none
 }
@@ -8173,22 +8183,22 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 .ed-element.preset-content-marquee-v2-default .animation-wrapper .h5,
 .ed-element.preset-content-marquee-v2-default .animation-wrapper h6,
 .ed-element.preset-content-marquee-v2-default .animation-wrapper .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-content-marquee-v2-default .animation-wrapper h1,
 .ed-element.preset-content-marquee-v2-default .animation-wrapper .h1 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-content-marquee-v2-default .animation-wrapper h2,
 .ed-element.preset-content-marquee-v2-default .animation-wrapper .h2 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-content-marquee-v2-default .animation-wrapper h3,
 .ed-element.preset-content-marquee-v2-default .animation-wrapper .h3 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-content-marquee-v2-default .animation-wrapper h4,
@@ -8198,19 +8208,19 @@ screen and (max-width: 35.9375rem) and (-ms-high-contrast: none) and (min-width:
 
 .ed-element.preset-content-marquee-v2-default .animation-wrapper h5,
 .ed-element.preset-content-marquee-v2-default .animation-wrapper .h5 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-content-marquee-v2-default .animation-wrapper h6,
 .ed-element.preset-content-marquee-v2-default .animation-wrapper .h6 {
-    color: #3498db
+    color: #1f6fa8
 }
 
 .ed-element.preset-content-marquee-v2-default .animation-wrapper,
 .ed-element.preset-content-marquee-v2-default .animation-wrapper .ed-text a,
 .ed-element.preset-content-marquee-v2-default .animation-wrapper .ed-text strong,
 .ed-element.preset-content-marquee-v2-default .animation-wrapper .ed-element:not(.ed-button)>a {
-    color: #727b80
+    color: #5a6469
 }
 
 .ed-element.preset-content-marquee-v2-default .animation-wrapper {

@@ -8,7 +8,7 @@
             "type": "chrome",
             "request": "launch",
             "name": "Open index.html",
-            "file": "c:\\Users\\alex.kobayashi_sankh\\Documents\\GitHub\\website\\index.html"
+            "file": "${workspaceFolder}/index.html"
         }
     ]
 }

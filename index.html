@@ -17,40 +17,37 @@
     <link rel="icon" type="image/png" href="images/32x32/8623364/alexkobayashi.png" sizes="32x32">
     <link rel="icon" type="image/png" href="images/96x96/8623364/alexkobayashi.png" sizes="96x96">
     <link rel="apple-touch-icon-precomposed" sizes="152x152" href="images/152x152/8623364/alexkobayashi.png">
-    <link rel="preconnect" href="#" />
-    <link rel="preload" href="webcard/static/app.min.1749634410.css" as="style" />
-    <link rel="stylesheet" href="webcard/static/app.min.1749634410.css" media="print" onload="this.media='all'" />
-    <link rel="preload" href="css/custom.240508032313.css" as="style" />
-    <link rel="stylesheet" href="css/custom.240508032313.css" media="print" onload="this.media='all'" id="customcss" />
-    <noscript>
-        <link rel="stylesheet" href="webcard/static/app.min.1749634410.css">
-        <link rel="stylesheet" href="css/custom.240508032313.css">
-    </noscript>
+    <link rel="stylesheet" href="webcard/static/app.min.1749634410.css" />
+    <link rel="stylesheet" href="css/custom.240508032313.css" id="customcss" />
     <link rel="canonical" href="index.html" />
-    <script>if (!webcard) var webcard = {}; webcard.id = 660825; webcard.moduleId = 5133438; webcard.culture = "pt"; webcard.type = 2; webcard.isEdit = false; webcard.isPreview = true; webcard.isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent); webcard.isTouch = 'ontouchstart' in window || navigator.msMaxTouchPoints > 0; webcard.googleMapsEmbedApiKey = 'AIzaSyDoOLq_ts27g3vEog9sGYB0GJSyWBDK9gs'; webcard.googleMapsApiKey = ''; webcard.apiHost = location.host + '/api.php'; var extraPath = '';</script>
-    <link rel="preload" as="style"
-        href="g/fonts6f43.css?family=Plus+Jakarta+Sans:regular,600,800%7CRoboto:regular,700,italic%7CSatisfy:300,regular,700&amp;subset=latin&amp;display=swap" />
-    <link rel="stylesheet" media="print" onload="this.media='all'"
-        href="g/fonts6f43.css?family=Plus+Jakarta+Sans:regular,600,800%7CRoboto:regular,700,italic%7CSatisfy:300,regular,700&amp;subset=latin&amp;display=swap" />
+    <script>if (!webcard) var webcard = {}; webcard.id = 660825; webcard.moduleId = 5133438; webcard.culture = "pt"; webcard.type = 2; webcard.isEdit = false; webcard.isPreview = true; webcard.isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent); webcard.isTouch = 'ontouchstart' in window || navigator.msMaxTouchPoints > 0; webcard.googleMapsEmbedApiKey = ''; webcard.googleMapsApiKey = ''; webcard.apiHost = location.host + '/api.php'; var extraPath = '';</script>
+    <link rel="stylesheet"
+        href="g/fonts6f43.css?family=Plus+Jakarta+Sans:regular,600,800%7CRoboto:regular,700,italic&amp;subset=latin&amp;display=swap" />
 
-<!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-            })(window,document,'script','dataLayer','GTM-MQ6PXQGQ');
-    </script>
-<!-- End Google Tag Manager -->
+<!-- Analytics: Cloudflare Web Analytics, injetado automaticamente pelo proxy
+     da Cloudflare. Nao ha snippet aqui de proposito.
+     O GTM (GTM-MQ6PXQGQ) foi removido: ele carregava GA4 (G-SMPBR5961N) e
+     PostHog com gravacao de sessao, gravando cookies de primeira parte. -->
 
-     
     <style>
         figure {
             margin: 0
         }
 
+        /* O teto tem que estar no proprio img, nao so no flex-basis do container:
+           quando o header fica sticky, custom.css:3522 aplica
+           "flex-basis: auto !important" no .logo. Af o width: 100% resolve contra
+           um container auto-dimensionado e cai na largura intrinseca do arquivo
+           (890px) - o logo explodia ao rolar a pagina. */
         #ed-235481625 img {
-            width: 300px;
+            width: 100%;
+            max-width: 240px;
+            height: auto;
+            display: block;
         }
 
         #ed-235481625 {
-            flex-basis: 179px;
+            flex-basis: 240px;
         }
 
         @media screen and (max-width: 975px) {
@@ -65,11 +62,18 @@
         }
 
         #ed-235481637 .button.active {
-            background: rgb(156, 158, 160) !important;
+            background: rgb(21, 82, 125) !important;
         }
 
         #ed-235481637 .button:hover {
-            background: rgb(156, 158, 160) !important;
+            background: rgb(21, 82, 125) !important;
+        }
+
+        /* .bg-primary usa !important, entao o hover precisa de especificidade
+           maior (ID) para escurecer. Mesmo tratamento nos dois CTAs. */
+        #ed-235482078 .button:hover,
+        #ed-235482078 .button.active {
+            background: rgb(21, 82, 125) !important;
         }
 
         #ed-235481637 {
@@ -100,6 +104,77 @@
             }
         }
 
+        /* H1 de marca. Menor que o H2 de proposta de valor de proposito: o nome
+           identifica, a oferta e que precisa dominar a hierarquia visual.
+           Tamanho semantico (h1) e peso visual sao coisas diferentes. */
+        #ed-ak-h1 h1 {
+            font-size: 28px;
+            line-height: 1.2;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+            color: #3d3d3a;
+            margin-bottom: 20px;
+        }
+
+        #ed-ak-h1 .ak-h1-sub {
+            display: block;
+            margin-top: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #1f6fa8;
+        }
+
+        @media screen and (max-width: 975px) {
+            #ed-ak-h1 h1 {
+                font-size: 24px;
+                margin-bottom: 16px;
+            }
+        }
+
+        @media screen and (max-width: 575px) {
+            #ed-ak-h1 h1 {
+                font-size: 22px;
+            }
+
+            #ed-ak-h1 .ak-h1-sub {
+                font-size: 12px;
+            }
+        }
+
+        /* CTA visivel tambem em tablet/mobile: alinha verticalmente e encolhe o botao
+           para caber ao lado do logo sem quebrar linha ate 320px. */
+        @media screen and (max-width: 975px) {
+            #ed-235481622>.inner {
+                align-items: center;
+                flex-wrap: nowrap;
+                gap: 12px;
+            }
+        }
+
+        @media screen and (max-width: 575px) {
+            /* Logo elastico em vez de largura fixa: 150px quando cabe, encolhendo
+               ate 90px nas telas mais estreitas. O min-width: 0 e necessario porque
+               flex item tem min-width: auto por padrao e nao encolheria. O botao
+               nao encolhe - o texto nao quebra. Medido: 320px fica sem overflow. */
+            #ed-235481625 {
+                flex: 0 1 150px;
+                min-width: 90px;
+            }
+
+            #ed-235481637 {
+                flex: 0 0 auto;
+            }
+
+            #ed-235481637 a.button {
+                width: auto;
+                white-space: nowrap;
+                padding: 10px 16px;
+                font-size: 14px;
+            }
+        }
+
         #ed-235481649 .space {
             height: 16px;
         }
@@ -109,8 +184,11 @@
         }
 
         @media screen and (max-width: 975px) {
+            /* Coluna de texto antes da foto no mobile/tablet. Com order: 1 a foto
+               ocupava a primeira tela inteira e o H1 e a proposta de valor caiam
+               abaixo da dobra em 390x844 e 768x1024. */
             #ed-235481643 {
-                order: 1;
+                order: -1;
             }
         }
 
@@ -121,6 +199,67 @@
         #ed-235481664 img {
             border-radius: 100%;
             width: 100%;
+            height: auto;
+        }
+
+        /* O cinza do corpo (#5a6469) sobre o azul claro do rodape (#b9dbf2) da
+           4.18:1 - abaixo dos 4.5:1 de AA. Medido no DOM renderizado.
+           A regra do tema para links do rodape (custom.css:3911) usa o mesmo
+           cinza, entao o link do LinkedIn precisa do mesmo tratamento. */
+        #ed-235482120 p,
+        #ed-ak-social a {
+            color: #3d3d3a;
+        }
+
+        /* Link social. Rotulo junto do icone: icone sozinho no rodape tem alvo
+           de toque pequeno e depende do usuario reconhecer o glifo.
+           O padding garante os 44px de altura recomendados para toque. */
+        /* .ed-text do tema vem com flex-basis: 100% e tomaria a linha inteira,
+           empurrando o link para baixo do copyright. */
+        #ed-ak-social {
+            flex: 0 0 auto;
+        }
+
+        #ed-ak-social a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 4px;
+            font-size: 16px;
+            line-height: 1.4;
+            text-decoration: none;
+        }
+
+        #ed-ak-social a:hover,
+        #ed-ak-social a:focus-visible {
+            color: #15527d;
+            text-decoration: underline;
+        }
+
+        #ed-ak-social .fa-linkedin {
+            font-size: 20px;
+        }
+
+        #ed-235482108>.inner {
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 24px;
+        }
+
+        @media screen and (max-width: 575px) {
+            #ed-235482108>.inner {
+                justify-content: center;
+            }
+        }
+
+        /* O tema nao tem img { height: auto }. Com os atributos width/height
+           presentes, a altura fica travada no valor do atributo e a imagem
+           distorce - entao cada imagem com dimensoes declaradas precisa disto. */
+        #ed-238818122 img,
+        #ed-235482066 img {
+            width: 100%;
+            height: auto;
+            display: block;
         }
 
         @media screen and (max-width: 575px) {
@@ -803,27 +942,25 @@
 </head>
 
 <body class="page-5133438 pagelayout-1 index slogan culture-pt">
-    <!-- Google Tag Manager (noscript) -->
-    <noscript>
-        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQ6PXQGQ" height="0" width="0" style="display:none;visibility:hidden"></iframe>
-    </noscript>
-    <!-- End Google Tag Manager (noscript) -->
     <div class="ed-element ed-container menu-wrapper wv-overflow_visible preset-menu-v2-healthy wv-boxed sticky"
         id="ed-235481622">
         <div class="inner">
            <div class="ed-element ed-logo logo" id="ed-235481625"><a href="index.html">
-                <img src="data:image/svg+xml,%3Csvg%20width='800'%20viewBox='0%200%20800%20111.01123595505618'%20xmlns='https://www.w3.org/2000/svg'%3E%3Crect%20width='800'%20height='111.01123595505618'%20style='fill:%20%23F7F7F7'%20/%3E%3C/svg%3E"
-                        alt="alexkobayashi.com.br" data-src="./images/1024/8623324/logo.webp" class="ed-lazyload">
+                <img src="./images/1024/8623324/logo.webp" alt="alexkobayashi.com.br"
+                        width="890" height="124" fetchpriority="high" decoding="async">
                     </a></div>
-            <div class="ed-element ed-button custom-theme hide-md hide-sm" id="ed-235481637"><a
-                    href="https://wa.me/5511982725900" class="button center color-user-2 button-normal bg-default"
-                    target="_blank">Fale conosco</a></div>
+            <div class="ed-element ed-button custom-theme" id="ed-235481637"><a
+                    href="https://wa.me/5511982725900" class="button center color-user-2 button-normal bg-primary"
+                    target="_blank" rel="noopener noreferrer">Fale conosco</a></div>
         </div>
     </div>
     <div class="ed-element ed-container preset-unequal-columns-v2-healthy wv-boxed" id="ed-235481640">
         <div class="inner">
             <div class="ed-element ed-container unequal-columns-box unequal-columns-box-flex" id="ed-235481643">
                 <div class="inner">
+                    <div class="ed-element ed-headline custom-theme" id="ed-ak-h1">
+                        <h1>Alex Kobayashi<span class="ak-h1-sub">Business &amp; Product Strategy</span></h1>
+                    </div>
                     <div class="ed-element ed-headline custom-theme" id="ed-235481646">
                         <h2>Ajudo sua empresa a alavancar os resultados do seu produto ou serviço digital</h2>
                     </div>
@@ -831,9 +968,9 @@
                         <div class="space"></div>
                     </div>
                     <div class="ed-element ed-text custom-theme" id="ed-235481652">
-                        <p><span style="color: rgb(114, 123, 128);">Da estratégia do negócio às entregas das squads,
+                        <p><span style="color: rgb(90, 100, 105);">Da estratégia do negócio às entregas das squads,
                                 personalizamos o serviço de acordo com as necessidades da sua empresa, com foco no
-                                impacto e no resultado.</span><span style="color: rgb(114, 123, 128);">&nbsp;Sempre em
+                                impacto e no resultado.</span><span style="color: rgb(90, 100, 105);">&nbsp;Sempre em
                                 conjunto com o seu time, modelamos nossos serviços para prepará-los para uma transição
                                 de continuidade dessa gestão do produto ou serviço.</span></p>
                     </div>
@@ -846,8 +983,9 @@
                 id="ed-235481661">
                 <div class="inner">
                     <figure class="ed-element ed-image" id="ed-235481664">
-                        <img src="./images/1024/8623324/Alex.webp" alt="" fetchpriority=high
-                                                       srcset="./images/1024/8623324/Alex.webp 576w, ./images/1024/8623324/Alex.webp 976w, ./images/1024/8623324/Alex.webp 1024w" class="ed-lazyload">
+                        <img src="./images/1024/8623324/Alex.webp"
+                                alt="Alex Kobayashi" fetchpriority="high" decoding="async"
+                                width="512" height="512">
                     </figure>
                 </div>
             </div>
@@ -967,7 +1105,7 @@
                 <div class="space"></div>
             </div>
             <div class="ed-element ed-text custom-theme" id="ed-235481793">
-                <p style="text-align: center;"><span style="color: rgb(114, 123, 128);">Abaixo o catálogo de serviços
+                <p style="text-align: center;"><span style="color: rgb(90, 100, 105);">Abaixo o catálogo de serviços
                         com os principais tipos de serviços prestados. Também podemos customizar de acordo com as
                         necessidades.</span></p>
             </div>
@@ -1015,7 +1153,7 @@
                                     </div>
                                     <div class="ed-element ed-button custom-theme" id="ed-238818101"><a
                                             href="https://wa.link/6ktapw" class="button center color-background"
-                                            target="_blank">Saiba mais</a></div>
+                                            target="_blank" rel="noopener noreferrer">Saiba mais</a></div>
                                 </div>
                             </div>
                         </div>
@@ -1059,7 +1197,7 @@
                                     </div>
                                     <div class="ed-element ed-button custom-theme" id="ed-238818107"><a
                                             href="https://wa.link/rduy9j" class="button center color-background"
-                                            target="_blank">Saiba mais</a></div>
+                                            target="_blank" rel="noopener noreferrer">Saiba mais</a></div>
                                 </div>
                             </div>
                         </div>
@@ -1104,7 +1242,7 @@
                                     </div>
                                     <div class="ed-element ed-button custom-theme" id="ed-238818113"><a
                                             href="https://wa.link/4c4ssx" class="button center color-user-2"
-                                            target="_blank">saiba mais</a></div>
+                                            target="_blank" rel="noopener noreferrer">saiba mais</a></div>
                                 </div>
                             </div>
                         </div>
@@ -1119,7 +1257,7 @@
                 <h2>Pilares fundamentais de trabalho</h2>
             </div>
             <div class="ed-element ed-text custom-theme" id="ed-238818116">
-                <p style="text-align: center;"><span style="color: rgb(114, 123, 128);">Acreditamos nos seguintes
+                <p style="text-align: center;"><span style="color: rgb(90, 100, 105);">Acreditamos nos seguintes
                         pilares para um trabalho de excelência na área de Produtos, sendo pessoas e cultura a base para
                         as demais.</span></p>
             </div>
@@ -1127,199 +1265,13 @@
                 <div class="space"></div>
             </div>
 			<figure class="ed-element ed-image" id="ed-238818122"><img
-                    src="data:image/svg+xml,%3Csvg%20width='1024'%20viewBox='0%200%201024%20249.35362578334826'%20xmlns='https://www.w3.org/2000/svg'%3E%3Crect%20width='1024'%20height='249.35362578334826'%20style='fill:%20%23F7F7F7'%20/%3E%3C/svg%3E"
-                    alt="" data-src="./images/1024/8623324/pilares.webp" class="ed-lazyload">
-                    
+                    src="./images/1024/8623324/pilares.webp"
+                    alt="Pilares fundamentais de trabalho: pessoas e cultura como base"
+                    width="2048" height="499" loading="lazy" decoding="async">
             </figure>
         </div>
     </div>
     
-	<!-- Depoimentos
-	
-	<div class="ed-element ed-container wv-boxed" id="ed-235482123">
-        <div class="inner">
-            <div class="ed-element ed-headline custom-theme" id="ed-235482126">
-                <h2>Opinião de clientes satisfeitos!</h2>
-            </div>
-            <div class="ed-element ed-spacer" id="ed-235482129">
-                <div class="space"></div>
-            </div>
-            <div class="ed-element ed-text custom-theme" id="ed-235482132">
-                <p style="text-align: center;">Alguns depoimentos reais de clientes:</p>
-            </div>
-        </div>
-    </div>
-    <div class="ed-element ed-container wv-overflow_visible preset-slider-content-v3-healthy" id="ed-235481928">
-        <div class="inner">
-            <div class="ed-element ed-content-slider wv-overflow_visible" id="ed-235481931">
-                <div class="slider-container"
-                    data-parameters="{&quot;items&quot;:[],&quot;adaptiveHeight&quot;:true,&quot;slidesToShow&quot;:1,&quot;slidesToScroll&quot;:1,&quot;rows&quot;:1,&quot;slidesPerRow&quot;:1,&quot;height&quot;:&quot;500px&quot;,&quot;animation&quot;:&quot;slide&quot;,&quot;animationSpeed&quot;:&quot;800ms&quot;,&quot;direction&quot;:&quot;horizontal&quot;,&quot;autoplay&quot;:false,&quot;autoplaySpeed&quot;:&quot;5s&quot;,&quot;pauseOnHover&quot;:true,&quot;loop&quot;:true,&quot;nav&quot;:true,&quot;dots&quot;:false,&quot;enlarge&quot;:false,&quot;retinaImages&quot;:false,&quot;lazyLoad&quot;:&quot;progressive&quot;,&quot;variableWidth&quot;:false,&quot;centerMode&quot;:true,&quot;centerPadding&quot;:&quot;25%&quot;,&quot;asNavFor&quot;:&quot;&quot;,&quot;responsive&quot;:[{&quot;breakpoint&quot;:976,&quot;settings&quot;:{&quot;slidesToShow&quot;:1,&quot;slidesToScroll&quot;:1,&quot;centerPadding&quot;:&quot;7%&quot;}},{&quot;breakpoint&quot;:576,&quot;settings&quot;:{&quot;slidesToShow&quot;:1,&quot;slidesToScroll&quot;:1,&quot;centerPadding&quot;:&quot;0%&quot;}}]}">
-                    <div class="ed-slider-item">
-                        <div class="ed-element ed-container full-width bg-user-2 wv-overflow_visible"
-                            style="background-size: auto;" id="ed-235481976">
-                            <div class="inner">
-                                <div class="ed-element ed-container" id="ed-235481979">
-                                    <div class="inner">
-                                        <figure class="ed-element ed-image" id="ed-235481982"><img
-                                                src="data:image/svg+xml,%3Csvg%20width='1920'%20viewBox='0%200%201920%201923.968992248062'%20xmlns='http://www.w3.org/2000/svg'%3E%3Crect%20width='1920'%20height='1923.968992248062'%20style='fill:%20%23F7F7F7'%20/%3E%3C/svg%3E"
-                                                alt="" class="ed-lazyload"
-                                                data-src="/images/1920%2C1935x1939%2B210%2B821/7027888/jeffery-erhunse-Z9lbmEjyYjU-unsplash.jpg"
-                                                srcset="data:image/svg+xml,%3Csvg%20width='1920'%20viewBox='0%200%201920%201923.968992248062'%20xmlns='http://www.w3.org/2000/svg'%3E%3Crect%20width='1920'%20height='1923.968992248062'%20style='fill:%20%23F7F7F7'%20/%3E%3C/svg%3E 1w"
-                                                data-srcset="/images/576%2C1935x1939%2B210%2B821/7027888/jeffery-erhunse-Z9lbmEjyYjU-unsplash.jpg 576w, /images/976%2C1935x1939%2B210%2B821/7027888/jeffery-erhunse-Z9lbmEjyYjU-unsplash.jpg 976w, /images/1920%2C1935x1939%2B210%2B821/7027888/jeffery-erhunse-Z9lbmEjyYjU-unsplash.jpg 1920w">
-                                        </figure>
-                                    </div>
-                                </div>
-                                <div class="ed-element ed-container" id="ed-235481985">
-                                    <div class="inner">
-                                        <div class="ed-element ed-headline custom-theme" id="ed-235481988">
-                                            <h4>Jessica Mayers</h4>
-                                        </div>
-                                        <div class="ed-element ed-container" id="ed-235481991">
-                                            <div class="inner">
-                                                <div class="ed-element ed-spacer" id="ed-235481994">
-                                                    <div class="space"></div>
-                                                </div>
-                                                <figure class="ed-element ed-icon" id="ed-235481997"><svg
-                                                        xmlns="http://www.w3.org/2000/svg" viewBox="24 0 528 512"
-                                                        data-icon="fa-solid-star" preserveAspectRatio="xMidYMid"
-                                                        style="overflow: hidden;">
-                                                        <path
-                                                            d="M381.2 150.3L524.9 171.5C536.8 173.2 546.8 181.6 550.6 193.1C554.4 204.7 551.3 217.3 542.7 225.9L438.5 328.1L463.1 474.7C465.1 486.7 460.2 498.9 450.2 506C440.3 513.1 427.2 514 416.5 508.3L288.1 439.8L159.8 508.3C149 514 135.9 513.1 126 506C116.1 498.9 111.1 486.7 113.2 474.7L137.8 328.1L33.58 225.9C24.97 217.3 21.91 204.7 25.69 193.1C29.46 181.6 39.43 173.2 51.42 171.5L195 150.3L259.4 17.97C264.7 6.954 275.9 -0.0391 288.1 -0.0391C300.4 -0.0391 311.6 6.954 316.9 17.97L381.2 150.3z"
-                                                            class="fill-user-4"></path>
-                                                    </svg></figure>
-                                                <figure class="ed-element ed-icon" id="ed-235482000"><svg
-                                                        xmlns="http://www.w3.org/2000/svg" viewBox="24 0 528 512"
-                                                        data-icon="fa-solid-star" preserveAspectRatio="xMidYMid"
-                                                        style="overflow: hidden;">
-                                                        <path
-                                                            d="M381.2 150.3L524.9 171.5C536.8 173.2 546.8 181.6 550.6 193.1C554.4 204.7 551.3 217.3 542.7 225.9L438.5 328.1L463.1 474.7C465.1 486.7 460.2 498.9 450.2 506C440.3 513.1 427.2 514 416.5 508.3L288.1 439.8L159.8 508.3C149 514 135.9 513.1 126 506C116.1 498.9 111.1 486.7 113.2 474.7L137.8 328.1L33.58 225.9C24.97 217.3 21.91 204.7 25.69 193.1C29.46 181.6 39.43 173.2 51.42 171.5L195 150.3L259.4 17.97C264.7 6.954 275.9 -0.0391 288.1 -0.0391C300.4 -0.0391 311.6 6.954 316.9 17.97L381.2 150.3z"
-                                                            class="fill-user-4"></path>
-                                                    </svg></figure>
-                                                <figure class="ed-element ed-icon" id="ed-235482003"><svg
-                                                        xmlns="http://www.w3.org/2000/svg" viewBox="24 0 528 512"
-                                                        data-icon="fa-solid-star" preserveAspectRatio="xMidYMid"
-                                                        style="overflow: hidden;">
-                                                        <path
-                                                            d="M381.2 150.3L524.9 171.5C536.8 173.2 546.8 181.6 550.6 193.1C554.4 204.7 551.3 217.3 542.7 225.9L438.5 328.1L463.1 474.7C465.1 486.7 460.2 498.9 450.2 506C440.3 513.1 427.2 514 416.5 508.3L288.1 439.8L159.8 508.3C149 514 135.9 513.1 126 506C116.1 498.9 111.1 486.7 113.2 474.7L137.8 328.1L33.58 225.9C24.97 217.3 21.91 204.7 25.69 193.1C29.46 181.6 39.43 173.2 51.42 171.5L195 150.3L259.4 17.97C264.7 6.954 275.9 -0.0391 288.1 -0.0391C300.4 -0.0391 311.6 6.954 316.9 17.97L381.2 150.3z"
-                                                            class="fill-user-4"></path>
-                                                    </svg></figure>
-                                                <figure class="ed-element ed-icon" id="ed-235482006"><svg
-                                                        xmlns="http://www.w3.org/2000/svg" viewBox="24 0 528 512"
-                                                        data-icon="fa-solid-star" preserveAspectRatio="xMidYMid"
-                                                        style="overflow: hidden;">
-                                                        <path
-                                                            d="M381.2 150.3L524.9 171.5C536.8 173.2 546.8 181.6 550.6 193.1C554.4 204.7 551.3 217.3 542.7 225.9L438.5 328.1L463.1 474.7C465.1 486.7 460.2 498.9 450.2 506C440.3 513.1 427.2 514 416.5 508.3L288.1 439.8L159.8 508.3C149 514 135.9 513.1 126 506C116.1 498.9 111.1 486.7 113.2 474.7L137.8 328.1L33.58 225.9C24.97 217.3 21.91 204.7 25.69 193.1C29.46 181.6 39.43 173.2 51.42 171.5L195 150.3L259.4 17.97C264.7 6.954 275.9 -0.0391 288.1 -0.0391C300.4 -0.0391 311.6 6.954 316.9 17.97L381.2 150.3z"
-                                                            class="fill-user-4"></path>
-                                                    </svg></figure>
-                                                <figure class="ed-element ed-icon" id="ed-235482009"><svg
-                                                        xmlns="http://www.w3.org/2000/svg" viewBox="24 0 528 512"
-                                                        data-icon="fa-solid-star" preserveAspectRatio="xMidYMid"
-                                                        style="overflow: hidden;">
-                                                        <path
-                                                            d="M381.2 150.3L524.9 171.5C536.8 173.2 546.8 181.6 550.6 193.1C554.4 204.7 551.3 217.3 542.7 225.9L438.5 328.1L463.1 474.7C465.1 486.7 460.2 498.9 450.2 506C440.3 513.1 427.2 514 416.5 508.3L288.1 439.8L159.8 508.3C149 514 135.9 513.1 126 506C116.1 498.9 111.1 486.7 113.2 474.7L137.8 328.1L33.58 225.9C24.97 217.3 21.91 204.7 25.69 193.1C29.46 181.6 39.43 173.2 51.42 171.5L195 150.3L259.4 17.97C264.7 6.954 275.9 -0.0391 288.1 -0.0391C300.4 -0.0391 311.6 6.954 316.9 17.97L381.2 150.3z"
-                                                            class="fill-user-4"></path>
-                                                    </svg></figure>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="ed-element ed-spacer" id="ed-235482012">
-                                    <div class="space"></div>
-                                </div>
-                                <div class="ed-element ed-text custom-theme" id="ed-235482015">
-                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate s libero
-                                        et velit interdum, ac per aliquet odio mattis. Class aptent taciti sociosqu ad
-                                        litora torquent per conubia nostra, per ad inceptos. Class aptent taciti
-                                        sociosqu ad litora torquent per.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="ed-slider-item">
-                        <div class="ed-element ed-container full-width bg-user-2 wv-overflow_visible"
-                            style="background-size: auto;" id="ed-235481934">
-                            <div class="inner">
-                                <div class="ed-element ed-container" id="ed-235481937">
-                                    <div class="inner">
-                                        <figure class="ed-element ed-image" id="ed-235481940"><img
-                                                src="data:image/svg+xml,%3Csvg%20width='900'%20viewBox='0%200%20900%20900'%20xmlns='http://www.w3.org/2000/svg'%3E%3Crect%20width='900'%20height='900'%20style='fill:%20%23F7F7F7'%20/%3E%3C/svg%3E"
-                                                alt="" class="ed-lazyload"
-                                                data-src="/images/1920%2C825x825%2B31%2B49/7027895/609d4a21b7d997cdeb626b2dfe51ba49.jpg"
-                                                srcset="data:image/svg+xml,%3Csvg%20width='900'%20viewBox='0%200%20900%20900'%20xmlns='http://www.w3.org/2000/svg'%3E%3Crect%20width='900'%20height='900'%20style='fill:%20%23F7F7F7'%20/%3E%3C/svg%3E 1w"
-                                                data-srcset="/images/576%2C825x825%2B31%2B49/7027895/609d4a21b7d997cdeb626b2dfe51ba49.jpg 576w, /images/900%2C825x825%2B31%2B49/7027895/609d4a21b7d997cdeb626b2dfe51ba49.jpg 900w">
-                                        </figure>
-                                    </div>
-                                </div>
-                                <div class="ed-element ed-container" id="ed-235481943">
-                                    <div class="inner">
-                                        <div class="ed-element ed-headline custom-theme" id="ed-235481946">
-                                            <h4>Sarah Marker</h4>
-                                        </div>
-                                        <div class="ed-element ed-container" id="ed-235481949">
-                                            <div class="inner">
-                                                <div class="ed-element ed-spacer" id="ed-235481952">
-                                                    <div class="space"></div>
-                                                </div>
-                                                <figure class="ed-element ed-icon" id="ed-235481955"><svg
-                                                        xmlns="http://www.w3.org/2000/svg" viewBox="24 0 528 512"
-                                                        data-icon="fa-solid-star" preserveAspectRatio="xMidYMid"
-                                                        style="overflow: hidden;">
-                                                        <path
-                                                            d="M381.2 150.3L524.9 171.5C536.8 173.2 546.8 181.6 550.6 193.1C554.4 204.7 551.3 217.3 542.7 225.9L438.5 328.1L463.1 474.7C465.1 486.7 460.2 498.9 450.2 506C440.3 513.1 427.2 514 416.5 508.3L288.1 439.8L159.8 508.3C149 514 135.9 513.1 126 506C116.1 498.9 111.1 486.7 113.2 474.7L137.8 328.1L33.58 225.9C24.97 217.3 21.91 204.7 25.69 193.1C29.46 181.6 39.43 173.2 51.42 171.5L195 150.3L259.4 17.97C264.7 6.954 275.9 -0.0391 288.1 -0.0391C300.4 -0.0391 311.6 6.954 316.9 17.97L381.2 150.3z"
-                                                            class="fill-user-4"></path>
-                                                    </svg></figure>
-                                                <figure class="ed-element ed-icon" id="ed-235481958"><svg
-                                                        xmlns="http://www.w3.org/2000/svg" viewBox="24 0 528 512"
-                                                        data-icon="fa-solid-star" preserveAspectRatio="xMidYMid"
-                                                        style="overflow: hidden;">
-                                                        <path
-                                                            d="M381.2 150.3L524.9 171.5C536.8 173.2 546.8 181.6 550.6 193.1C554.4 204.7 551.3 217.3 542.7 225.9L438.5 328.1L463.1 474.7C465.1 486.7 460.2 498.9 450.2 506C440.3 513.1 427.2 514 416.5 508.3L288.1 439.8L159.8 508.3C149 514 135.9 513.1 126 506C116.1 498.9 111.1 486.7 113.2 474.7L137.8 328.1L33.58 225.9C24.97 217.3 21.91 204.7 25.69 193.1C29.46 181.6 39.43 173.2 51.42 171.5L195 150.3L259.4 17.97C264.7 6.954 275.9 -0.0391 288.1 -0.0391C300.4 -0.0391 311.6 6.954 316.9 17.97L381.2 150.3z"
-                                                            class="fill-user-4"></path>
-                                                    </svg></figure>
-                                                <figure class="ed-element ed-icon" id="ed-235481961"><svg
-                                                        xmlns="http://www.w3.org/2000/svg" viewBox="24 0 528 512"
-                                                        data-icon="fa-solid-star" preserveAspectRatio="xMidYMid"
-                                                        style="overflow: hidden;">
-                                                        <path
-                                                            d="M381.2 150.3L524.9 171.5C536.8 173.2 546.8 181.6 550.6 193.1C554.4 204.7 551.3 217.3 542.7 225.9L438.5 328.1L463.1 474.7C465.1 486.7 460.2 498.9 450.2 506C440.3 513.1 427.2 514 416.5 508.3L288.1 439.8L159.8 508.3C149 514 135.9 513.1 126 506C116.1 498.9 111.1 486.7 113.2 474.7L137.8 328.1L33.58 225.9C24.97 217.3 21.91 204.7 25.69 193.1C29.46 181.6 39.43 173.2 51.42 171.5L195 150.3L259.4 17.97C264.7 6.954 275.9 -0.0391 288.1 -0.0391C300.4 -0.0391 311.6 6.954 316.9 17.97L381.2 150.3z"
-                                                            class="fill-user-4"></path>
-                                                    </svg></figure>
-                                                <figure class="ed-element ed-icon" id="ed-235481964"><svg
-                                                        xmlns="http://www.w3.org/2000/svg" viewBox="24 0 528 512"
-                                                        data-icon="fa-solid-star" preserveAspectRatio="xMidYMid"
-                                                        style="overflow: hidden;">
-                                                        <path
-                                                            d="M381.2 150.3L524.9 171.5C536.8 173.2 546.8 181.6 550.6 193.1C554.4 204.7 551.3 217.3 542.7 225.9L438.5 328.1L463.1 474.7C465.1 486.7 460.2 498.9 450.2 506C440.3 513.1 427.2 514 416.5 508.3L288.1 439.8L159.8 508.3C149 514 135.9 513.1 126 506C116.1 498.9 111.1 486.7 113.2 474.7L137.8 328.1L33.58 225.9C24.97 217.3 21.91 204.7 25.69 193.1C29.46 181.6 39.43 173.2 51.42 171.5L195 150.3L259.4 17.97C264.7 6.954 275.9 -0.0391 288.1 -0.0391C300.4 -0.0391 311.6 6.954 316.9 17.97L381.2 150.3z"
-                                                            class="fill-user-4"></path>
-                                                    </svg></figure>
-                                                <figure class="ed-element ed-icon" id="ed-235481967"><svg
-                                                        xmlns="http://www.w3.org/2000/svg" viewBox="24 0 528 512"
-                                                        data-icon="fa-solid-star" preserveAspectRatio="xMidYMid"
-                                                        style="overflow: hidden;">
-                                                        <path
-                                                            d="M381.2 150.3L524.9 171.5C536.8 173.2 546.8 181.6 550.6 193.1C554.4 204.7 551.3 217.3 542.7 225.9L438.5 328.1L463.1 474.7C465.1 486.7 460.2 498.9 450.2 506C440.3 513.1 427.2 514 416.5 508.3L288.1 439.8L159.8 508.3C149 514 135.9 513.1 126 506C116.1 498.9 111.1 486.7 113.2 474.7L137.8 328.1L33.58 225.9C24.97 217.3 21.91 204.7 25.69 193.1C29.46 181.6 39.43 173.2 51.42 171.5L195 150.3L259.4 17.97C264.7 6.954 275.9 -0.0391 288.1 -0.0391C300.4 -0.0391 311.6 6.954 316.9 17.97L381.2 150.3z"
-                                                            class="fill-user-4"></path>
-                                                    </svg></figure>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="ed-element ed-spacer" id="ed-235481970">
-                                    <div class="space"></div>
-                                </div>
-                                <div class="ed-element ed-text custom-theme" id="ed-235481973">
-                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate s libero
-                                        et velit interdum, ac per aliquet odio mattis. Class aptent taciti sociosqu ad
-                                        litora torquent per conubia nostra, per ad inceptos. Class aptent taciti
-                                        sociosqu ad litora torquent per.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>-->
     <div class="ed-element ed-container wv-boxed wv-spacer" id="ed-240261996">
         <div class="inner">
             <div class="ed-element ed-headline custom-theme" id="ed-240261999">
@@ -1333,18 +1285,18 @@
             <div class="ed-element ed-container unequal-columns-box unequal-columns-box-flex" id="ed-240262005">
                 <div class="inner">
                     <div class="ed-element ed-container columns-box wv-overflow_visible" id="ed-240262008">
-                        <p class="p1" style="text-align: justify;"><br></p>
-                        <p class="p1" style="text-align: justify;"><br></p>
                         <div class="inner">
                             <div class="ed-element ed-container unequal-columns-box unequal-columns-box-shrink"
                                 id="ed-240262011">
                                 <div class="inner">
                                     <div class="ed-element ed-html" id="ed-240262014">
                                         <section
-                                            style="height: 520px; border-width: 10px ; box-shadow: rgba(142, 151, 158, 0.15) 0px 4px 19px 0px; border-radius: 16px; overflow: hidden; width: 100%; max-width: 650px;">
+                                            style="height: 520px; box-shadow: rgba(142, 151, 158, 0.15) 0px 4px 19px 0px; border-radius: 16px; overflow: hidden; width: 100%; max-width: 650px;">
                                             <iframe
                                                 src="https://adplist.org/widgets/single-session?src=alex-kobayashi&amp;session=2940-general-mentorship"
                                                 title="Mentorship Session" width="100%" height="100%" loading="lazy"
+                                                sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
+                                                referrerpolicy="strict-origin-when-cross-origin"
                                                 style="border: 0px;"></iframe></section>
                                     </div>
                                 </div>
@@ -1363,29 +1315,29 @@
                                     <div class="ed-element ed-text custom-theme" id="ed-240262026">
                                         <h4 style="text-align: center;">Mentoria gratuita para profissionais de Produto
                                             e Design.</h4>
-                                        <p style="text-align: justify;"><br></p>
-                                        <p style="text-align: justify;">Estou comprometido em contribuir para o
+                                        <p style="text-align: left;"><br></p>
+                                        <p style="text-align: left;">Estou comprometido em contribuir para o
                                             crescimento e desenvolvimento da comunidade de Produto e Design. Entendo que
                                             navegar pelo universo da gestão de produtos digitais pode ser desafiador,
                                             especialmente para aqueles que estão começando suas carreiras ou buscam
                                             aprimorar suas habilidades. É por isso que reservo um tempo valioso de minha
                                             agenda para oferecer orientação e suporte a profissionais em ascensão nessa
                                             área.</p>
-                                        <p style="text-align: justify;"><br></p>
-                                        <p class="p1" style="text-align: justify;">Minha abordagem de mentoria é
+                                        <p style="text-align: left;"><br></p>
+                                        <p class="p1" style="text-align: left;">Minha abordagem de mentoria é
                                             prática, personalizada e centrada no desenvolvimento de habilidades
                                             essenciais para o sucesso na gestão de produtos e no design de experiência
                                             do usuário. Durante nossas sessões, podemos discutir desde estratégias de
                                             roadmap até formas de trabalho entre Produto e Design, passando por desafios
                                             específicos que você enfrenta em seu trabalho diário.</p>
-                                        <p class="p1" style="text-align: justify;"><br></p>
-                                        <p class="p1" style="text-align: justify;">Esteja você começando sua jornada
+                                        <p class="p1" style="text-align: left;"><br></p>
+                                        <p class="p1" style="text-align: left;">Esteja você começando sua jornada
                                             como profissional de produto ou buscando insights para impulsionar sua
                                             carreira, estou aqui para ajudar. Minha missão é capacitar você a alcançar
                                             seus objetivos e se destacar no competitivo mercado de produtos digitais.
                                         </p>
-                                        <p class="p1" style="text-align: justify;"><br></p>
-                                        <p class="p1" style="text-align: justify;">Para agendar uma sessão de mentoria
+                                        <p class="p1" style="text-align: left;"><br></p>
+                                        <p class="p1" style="text-align: left;">Para agendar uma sessão de mentoria
                                             gratuita, basta selecionar o melhor dia e horário. Estou ansioso para
                                             colaborar com você e testemunhar seu crescimento profissional!</p>
                                     </div>
@@ -1405,18 +1357,16 @@
                     <div class="ed-element ed-container flex-justify-content-start footer-thrud-box" id="ed-235482063">
                         <div class="inner">
                             <div class="ed-element ed-logo logo" id="ed-235482066"><a href="index.html"><img
-                                        src="data:image/svg+xml,%3Csvg%20width='179'%20viewBox='0%200%20179%2024.83876404494382'%20xmlns='https://www.w3.org/2000/svg'%3E%3Crect%20width='179'%20height='24.83876404494382'%20style='fill:%20%23F7F7F7'%20/%3E%3C/svg%3E"
-                                        alt="alexkobayashi.com.br" data-src="./images/1024/8623324/logo.webp"
-                                        class="ed-lazyload"
-                                        srcset="data:image/svg+xml,%3Csvg%20width='179'%20viewBox='0%200%20179%2024.83876404494382'%20xmlns='https://www.w3.org/2000/svg'%3E%3Crect%20width='179'%20height='24.83876404494382'%20style='fill:%20%23F7F7F7'%20/%3E%3C/svg%3E 1w"></a></div>
+                                        src="./images/1024/8623324/logo.webp" alt="alexkobayashi.com.br"
+                                        width="890" height="124" loading="lazy" decoding="async"></a></div>
                         </div>
                     </div>					
                     <div class="ed-element ed-container footer-thrud-box" id="ed-235482075">
                         <div class="inner">
                             <div class="ed-element ed-button custom-theme" id="ed-235482078"><a
                                     href="https://wa.me/5511982725900"
-                                    class="button center color-user-2 color-active-user-2 bg-active-default button-normal bg-default"
-                                    target="_blank">fale conosco</a></div>
+                                    class="button center color-user-2 color-active-user-2 button-normal bg-primary"
+                                    target="_blank" rel="noopener noreferrer">fale conosco</a></div>
                         </div>
                     </div>
                 </div>
@@ -1436,6 +1386,12 @@
                                         contenteditable="false">alexkobayashi.com.br</span>. All rights reserved</p>
                             </div>
                         </div>
+                    </div>
+                    <div class="ed-element ed-text custom-theme" id="ed-ak-social">
+                        <a href="https://www.linkedin.com/in/alexkobayashi" target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Perfil de Alex Kobayashi no LinkedIn (abre em nova aba)"><i class="fa fa-linkedin"
+                                aria-hidden="true"></i><span>LinkedIn</span></a>
                     </div>
                 </div>
             </div>
